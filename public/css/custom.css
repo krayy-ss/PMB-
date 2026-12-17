@@ -1,0 +1,410 @@
+/* ==========================================================================
+   PMB MIC (Pondok Pesantren Muslimin Indonesia Center) Modern Stylesheet
+   Palette: Islamic Deep Forest Emerald & Regal Gold Accents
+   ========================================================================== */
+
+:root {
+    --mic-green-900: #072e1c;
+    --mic-green-800: #0b462b;
+    --mic-green-700: #0f5c38;
+    --mic-green-600: #147447;
+    --mic-green-500: #198754;
+    --mic-green-100: #e8f5ee;
+    --mic-green-50:  #f2f9f5;
+
+    --mic-gold-600:  #b88a1b;
+    --mic-gold-500:  #d4af37;
+    --mic-gold-400:  #e6c860;
+    --mic-gold-100:  #fdf8e6;
+
+    --mic-text-dark: #1e293b;
+    --mic-text-muted: #64748b;
+    --mic-bg-light:  #f8faf9;
+    --mic-border:    #e2e8f0;
+
+    --mic-shadow-sm: 0 2px 4px rgba(0,0,0,0.04);
+    --mic-shadow-md: 0 10px 25px -5px rgba(15, 92, 56, 0.08), 0 8px 10px -6px rgba(0,0,0,0.03);
+    --mic-shadow-lg: 0 20px 35px -10px rgba(15, 92, 56, 0.15);
+
+    --mic-radius-sm: 8px;
+    --mic-radius-md: 14px;
+    --mic-radius-lg: 20px;
+    --mic-radius-xl: 28px;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    color: var(--mic-text-dark);
+    background-color: var(--mic-bg-light);
+    overflow-x: hidden;
+}
+
+/* ==========================================
+   Typography & Utilities
+   ========================================== */
+.font-display {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    letter-spacing: -0.02em;
+}
+
+.text-green-mic {
+    color: var(--mic-green-700) !important;
+}
+
+.text-gold-mic {
+    color: var(--mic-gold-500) !important;
+}
+
+.bg-green-mic {
+    background-color: var(--mic-green-700) !important;
+    color: #ffffff;
+}
+
+.bg-green-gradient {
+    background: linear-gradient(135deg, var(--mic-green-800) 0%, var(--mic-green-700) 50%, var(--mic-green-600) 100%) !important;
+}
+
+.bg-gold-gradient {
+    background: linear-gradient(135deg, var(--mic-gold-600) 0%, var(--mic-gold-500) 100%) !important;
+}
+
+.bg-pattern {
+    background-color: var(--mic-green-800);
+    background-image: radial-gradient(rgba(212, 175, 55, 0.12) 1px, transparent 1px);
+    background-size: 24px 24px;
+}
+
+/* ==========================================
+   Buttons
+   ========================================== */
+.btn-mic-primary {
+    background: linear-gradient(135deg, var(--mic-green-700) 0%, var(--mic-green-600) 100%);
+    color: #ffffff;
+    border: none;
+    font-weight: 600;
+    padding: 0.65rem 1.4rem;
+    border-radius: var(--mic-radius-sm);
+    box-shadow: 0 4px 14px rgba(15, 92, 56, 0.25);
+    transition: all 0.25s ease;
+}
+
+.btn-mic-primary:hover, .btn-mic-primary:focus {
+    background: linear-gradient(135deg, var(--mic-green-800) 0%, var(--mic-green-700) 100%);
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(15, 92, 56, 0.35);
+}
+
+.btn-mic-gold {
+    background: linear-gradient(135deg, var(--mic-gold-500) 0%, var(--mic-gold-600) 100%);
+    color: #ffffff;
+    border: none;
+    font-weight: 600;
+    padding: 0.65rem 1.4rem;
+    border-radius: var(--mic-radius-sm);
+    box-shadow: 0 4px 14px rgba(212, 175, 55, 0.3);
+    transition: all 0.25s ease;
+}
+
+.btn-mic-gold:hover, .btn-mic-gold:focus {
+    background: linear-gradient(135deg, #c79f2b 0%, #a47a14 100%);
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(212, 175, 55, 0.4);
+}
+
+.btn-mic-outline {
+    background: transparent;
+    color: var(--mic-green-700);
+    border: 2px solid var(--mic-green-700);
+    font-weight: 600;
+    padding: 0.6rem 1.3rem;
+    border-radius: var(--mic-radius-sm);
+    transition: all 0.25s ease;
+}
+
+.btn-mic-outline:hover {
+    background: var(--mic-green-700);
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+/* ==========================================
+   Cards & Glassmorphism
+   ========================================== */
+.card-modern {
+    background: #ffffff;
+    border: 1px solid rgba(226, 232, 240, 0.8);
+    border-radius: var(--mic-radius-md);
+    box-shadow: var(--mic-shadow-md);
+    transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--mic-shadow-lg);
+    border-color: rgba(20, 116, 71, 0.3);
+}
+
+/* ==========================================
+   Public Navbar
+   ========================================== */
+.mic-navbar {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    padding: 0.8rem 0;
+    transition: all 0.3s ease;
+}
+
+.mic-navbar .nav-link {
+    font-weight: 500;
+    color: var(--mic-text-dark);
+    padding: 0.5rem 1rem !important;
+    transition: color 0.2s ease;
+}
+
+.mic-navbar .nav-link:hover, .mic-navbar .nav-link.active {
+    color: var(--mic-green-600);
+}
+
+/* ==========================================
+   Hero Section
+   ========================================== */
+.hero-wrapper {
+    position: relative;
+    padding: 5rem 0 6rem 0;
+    background: linear-gradient(135deg, var(--mic-green-900) 0%, var(--mic-green-800) 60%, var(--mic-green-700) 100%);
+    color: #ffffff;
+    overflow: hidden;
+}
+
+.hero-wrapper::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: radial-gradient(rgba(212, 175, 55, 0.15) 1.5px, transparent 1.5px);
+    background-size: 32px 32px;
+    opacity: 0.7;
+    pointer-events: none;
+}
+
+.hero-title {
+    font-size: 2.85rem;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 2.1rem;
+    }
+}
+
+/* ==========================================
+   Dashboard Layout (Sidebar + Topbar + Content)
+   ========================================== */
+.dashboard-wrapper {
+    display: flex;
+    min-height: 100vh;
+}
+
+.dashboard-sidebar {
+    width: 280px;
+    background: linear-gradient(180deg, var(--mic-green-900) 0%, var(--mic-green-800) 100%);
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow-y: auto;
+    box-shadow: 4px 0 15px rgba(0, 0, 0, 0.05);
+    z-index: 1040;
+    transition: all 0.3s ease;
+}
+
+.sidebar-brand {
+    padding: 1.5rem 1.5rem 1.25rem 1.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sidebar-menu {
+    padding: 1rem 0;
+    flex-grow: 1;
+}
+
+.sidebar-heading {
+    padding: 0.5rem 1.5rem;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: rgba(255, 255, 255, 0.5);
+    font-weight: 700;
+}
+
+.sidebar-link {
+    display: flex;
+    align-items: center;
+    padding: 0.75rem 1.5rem;
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.925rem;
+    border-left: 4px solid transparent;
+    transition: all 0.2s ease;
+}
+
+.sidebar-link i {
+    width: 24px;
+    font-size: 1.1rem;
+    margin-right: 0.85rem;
+    opacity: 0.85;
+}
+
+.sidebar-link:hover {
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.sidebar-link.active {
+    color: #ffffff;
+    background: rgba(212, 175, 55, 0.15);
+    border-left-color: var(--mic-gold-500);
+    font-weight: 600;
+}
+
+.sidebar-link.active i {
+    color: var(--mic-gold-400);
+}
+
+.dashboard-main {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    background-color: var(--mic-bg-light);
+}
+
+.dashboard-topbar {
+    height: 70px;
+    background: #ffffff;
+    border-bottom: 1px solid var(--mic-border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 1020;
+}
+
+.dashboard-content {
+    padding: 2rem;
+    flex-grow: 1;
+}
+
+@media (max-width: 991.98px) {
+    .dashboard-sidebar {
+        position: fixed;
+        left: -280px;
+    }
+    .dashboard-sidebar.show {
+        left: 0;
+    }
+    .dashboard-topbar {
+        padding: 0 1rem;
+    }
+    .dashboard-content {
+        padding: 1.25rem;
+    }
+}
+
+/* ==========================================
+   Jalur Card Selection
+   ========================================== */
+.jalur-select-card {
+    border: 2px solid var(--mic-border);
+    border-radius: var(--mic-radius-md);
+    padding: 1.5rem;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    background: #ffffff;
+    height: 100%;
+    position: relative;
+}
+
+.jalur-select-card:hover {
+    border-color: var(--mic-green-500);
+    box-shadow: var(--mic-shadow-md);
+}
+
+.jalur-select-card.selected {
+    border-color: var(--mic-green-700);
+    background: var(--mic-green-50);
+    box-shadow: 0 0 0 3px rgba(15, 92, 56, 0.15);
+}
+
+/* ==========================================
+   Steps Timeline
+   ========================================== */
+.step-timeline {
+    position: relative;
+    padding-left: 2.5rem;
+}
+
+.step-timeline::before {
+    content: '';
+    position: absolute;
+    left: 17px;
+    top: 10px;
+    bottom: 10px;
+    width: 2px;
+    background: #e2e8f0;
+}
+
+.step-item {
+    position: relative;
+    margin-bottom: 2rem;
+}
+
+.step-icon {
+    position: absolute;
+    left: -2.5rem;
+    top: 0;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: var(--mic-green-700);
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 0.9rem;
+    border: 3px solid #ffffff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* ==========================================
+   Print Stylesheet
+   ========================================== */
+@media print {
+    .no-print, .dashboard-sidebar, .dashboard-topbar, .btn {
+        display: none !important;
+    }
+    body, .dashboard-main, .dashboard-content {
+        background: #ffffff !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+    .card-modern {
+        border: none !important;
+        box-shadow: none !important;
+    }
+}
